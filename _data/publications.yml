@@ -2,7 +2,44 @@
 # (run weekly by GitHub Actions). You may edit it by hand: `description`,
 # `thumbnail`, `featured`, `hidden`, `code` and `title` are never overwritten
 # by the script. Citation counts and journal details are refreshed automatically.
-# Last updated: 2026-12-07
+# Last updated: 2026-12-15
+- id: '2612.13617'
+  title: 'The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission'
+  authors:
+  - S. D. B. Fell
+  year: 2026
+  date: '2026-12-08'
+  type: preprint
+  arxiv: '2612.13617'
+  inspire: 3239918
+  citations: 0
+  url: https://arxiv.org/abs/2612.13617
+  abstract: Gravitational waves carry linear momentum, so a source that radiates preferentially in one
+    direction recoils in the other. In nature this recoil is transient, as in the superkicks of merging
+    black holes. Earlier propulsion proposals have relied on approximate vacuum solutions with unspecified
+    sources or on elaborate matter couplings. To our knowledge, no compact, externally driven source has
+    been shown to sustain a steady gravitational wave thrust, nor has the maximum thrust per unit radiated
+    power been determined. We address both. We first hold two identical spheres on a fixed circular orbit
+    with equal and opposite spins kept tangent to their trajectories, freezing the superkick configuration
+    in place. Interference between their mass and current quadrupole radiation produces a constant thrust
+    along the orbital axis, which we compute to first post-Newtonian order, including the mass and stresses
+    of the supporting rod. Spheres of 1.4,M_odot and radius 11~km, 60~km apart and driven at 43.4~Hz orbital
+    and 100~Hz spin frequencies, accelerate at about 9.8,m,s^{-2}. We then derive a universal bound on
+    the thrust-to-power ratio of gravitational radiation of given multipole content, set by the largest
+    zero of a Jacobi polynomial. The bound caps a pure quadrupole at two-thirds of the photon-rocket limit
+    1/c and approaches that limit only as higher multipoles are added. Rather than demand relativistic
+    internal motion, we supply these multipoles through geometry. Borrowing from end-fire antennas, we
+    phase-lock non-spinning orbiting pairs stacked along a common axis, so that pairs radiating symmetrically
+    on their own together beam one way. A 16-pair array reaches 92.3% of 1/c. Both configurations demand
+    extreme power and structural strength, but establish that steady, collimated gravitational wave propulsion
+    is permitted in principle.
+  description: Gravitational waves carry momentum, so in principle a carefully arranged source could push
+    itself along without expelling any fuel, yet no one had shown a steady version or found its efficiency
+    limit. We design two such engines, compute their thrust, and prove a universal ceiling on thrust per
+    unit radiated power set by multipole structure.
+  thumbnail: /assets/img/publications/2612.13617.png
+  featured: true
+  hidden: false
 - id: '2608.10800'
   title: Radiative Signatures from Warp Drives Traveling Through the Earth's Atmosphere
   authors:
@@ -183,7 +220,7 @@
   type: preprint
   arxiv: '2201.11634'
   inspire: 2020688
-  citations: 18
+  citations: 20
   url: https://arxiv.org/abs/2201.11634
   featured: false
   hidden: false
@@ -214,7 +251,7 @@
   doi: 10.1103/physrevd.105.024042
   arxiv: '2109.03174'
   inspire: 1918134
-  citations: 275
+  citations: 276
   url: https://arxiv.org/abs/2109.03174
   featured: true
   hidden: false
