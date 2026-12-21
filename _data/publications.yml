@@ -2,7 +2,7 @@
 # (run weekly by GitHub Actions). You may edit it by hand: `description`,
 # `thumbnail`, `featured`, `hidden`, `code` and `title` are never overwritten
 # by the script. Citation counts and journal details are refreshed automatically.
-# Last updated: 2026-12-15
+# Last updated: 2026-12-21
 - id: '2612.13617'
   title: 'The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission'
   authors:
@@ -251,7 +251,7 @@
   doi: 10.1103/physrevd.105.024042
   arxiv: '2109.03174'
   inspire: 1918134
-  citations: 276
+  citations: 277
   url: https://arxiv.org/abs/2109.03174
   featured: true
   hidden: false
@@ -288,7 +288,7 @@
   doi: 10.1088/1361-6382/ac0e47
   arxiv: '2104.06488'
   inspire: 1858216
-  citations: 32
+  citations: 33
   url: https://arxiv.org/abs/2104.06488
   featured: true
   hidden: false
